@@ -391,7 +391,7 @@ def render_readme(data) -> str:
     out.append("")
     out.append("`scripts/collect.py` 会：读取 GitHub Releases 拿版本号 → 读官方更新源 `dsh-desk/feeds/win-x64/stable.yml` → 拼出候选地址 → 逐个 HEAD 探测 → 只把返回 200 的写进 `links.json` 和本 README。")
     out.append("")
-    out.append("GitHub Actions（`.github/workflows/update.yml`）每天自动跑一次，有变化就自动提交。本地也可以跑：")
+    out.append("GitHub Actions（`.github/workflows/update.yml`）每周一北京时间 10:23 自动跑一次，有变化就自动提交；也可以到 Actions 页面手动触发立即刷新。本地也可以跑：")
     out.append("")
     out.append("```bash")
     out.append("python3 scripts/collect.py")

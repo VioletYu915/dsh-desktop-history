@@ -2,8 +2,8 @@ name: update-links
 
 on:
   schedule:
-    # 每天 UTC 02:23（北京时间 10:23）跑一次
-    - cron: "23 2 * * *"
+    # 每周一 UTC 02:23（北京时间周一 10:23）跑一次
+    - cron: "23 2 * * 1"
   workflow_dispatch:
 
 permissions:
